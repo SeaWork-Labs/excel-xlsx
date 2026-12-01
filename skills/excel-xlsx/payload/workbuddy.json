@@ -1,0 +1,6 @@
+{
+  "display_name": "Excel 表格处理",
+  "display_name_en": "Excel / XLSX",
+  "description_zh": "创建、检查与修改 Excel 工作簿（.xlsx/.xlsm/.xls/.csv/.tsv），可靠处理公式、日期与数据类型、格式化、合并单元格、重算与模板保真。触发词：Excel、xlsx、表格、工作簿、电子表格、公式、单元格格式、数据透视、CSV 转换。",
+  "description_en": "Create, inspect, and edit Excel workbooks (.xlsx/.xlsm/.xls/.csv/.tsv) with reliable formulas, dates, data types, formatting, merged cells, recalculation, and template preservation. Use when asked to build, read, or fix a spreadsheet."
+}
